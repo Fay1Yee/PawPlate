@@ -50,7 +50,7 @@
 ### 前端开发
 ```bash
 cd miniapp
-# 使用微信开发者工具打开项目
+# 使用抖音开发者工具打开项目
 # 或使用静态服务器预览
 python -m http.server 8080
 ```
@@ -66,7 +66,7 @@ npm start
 
 ```
 PawPlate/
-├── miniapp/                 # 微信小程序前端
+├── miniapp/                 # 抖音小程序前端
 │   ├── pages/               # 页面文件
 │   │   ├── RecipeDetail/    # 食谱详情页
 │   │   ├── Home/           # 首页
