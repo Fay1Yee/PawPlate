@@ -1,3 +1,5 @@
+
+
 # PawPlate - 智能宠物食谱小程序
 
 一个为宠物主人提供个性化食谱推荐的抖音小程序，集成AI图片生成和智能推荐功能。
@@ -60,6 +62,7 @@ python -m http.server 8080
 cd server
 npm install
 npm start
+# 可选开发模式：npm run dev 使用 nodemon 热重载
 ```
 
 ## 📦 项目结构
